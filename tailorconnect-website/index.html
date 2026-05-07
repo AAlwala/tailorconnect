@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailor Connect Hyderabad - Find Trusted Tailors in Hyderabad</title>
+    <meta name="description" content="Find trusted tailors across Hyderabad — Banjara Hills, Jubilee Hills, Madhapur, Kondapur, Gachibowli and more. Easy ordering, real-time tracking, and direct messaging with your tailor.">
+    <meta name="keywords" content="tailor in Hyderabad, Hyderabad tailoring, stitching Hyderabad, custom clothing Hyderabad, find tailor Hyderabad, tailor app Hyderabad, Banjara Hills tailor, Jubilee Hills tailor, Madhapur tailor, Gachibowli tailor">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            z-index: 100;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-logo img {
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+        }
+
+        .nav-logo span {
+            font-size: 22px;
+            font-weight: 700;
+            color: #4A8C7F;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #4A8C7F;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 140px 30px 80px;
+            background: linear-gradient(135deg, #D6E4EE 0%, #E8F2EF 50%, #fff 100%);
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero img {
+            width: 180px;
+            height: 180px;
+            border-radius: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 40px rgba(74, 140, 127, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: #4A8C7F;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #4A8C7F;
+            color: #fff;
+            padding: 16px 35px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 5px 20px rgba(74, 140, 127, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(74, 140, 127, 0.4);
+        }
+
+        .btn-secondary {
+            background: #fff;
+            color: #4A8C7F;
+            padding: 16px 35px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            border: 2px solid #4A8C7F;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            background: #E8F2EF;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 30px;
+            background: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+            font-size: 18px;
+            color: #888;
+        }
+
+        .features-grid {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: #f9fafb;
+            border-radius: 20px;
+            padding: 35px 25px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 20px;
+            background: #E8F2EF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 32px;
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 15px;
+            color: #777;
+            line-height: 1.6;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            padding: 100px 30px;
+            background: linear-gradient(135deg, #E8F2EF 0%, #D6E4EE 100%);
+        }
+
+        .steps {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #4A8C7F;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .step-content p {
+            font-size: 15px;
+            color: #777;
+            line-height: 1.5;
+        }
+
+        /* For Tailors Section */
+        .for-tailors {
+            padding: 100px 30px;
+            background: #fff;
+        }
+
+        .tailors-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .tailors-text {
+            flex: 1;
+        }
+
+        .tailors-text h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .tailors-text p {
+            font-size: 17px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .tailor-benefits {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .tailor-benefits li {
+            padding: 10px 0;
+            font-size: 16px;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .tailor-benefits li::before {
+            content: "✓";
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: #E8F2EF;
+            color: #4A8C7F;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .tailors-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .tailors-image .phone-mockup {
+            width: 280px;
+            height: 500px;
+            background: linear-gradient(135deg, #4A8C7F 0%, #5BA89A 100%);
+            border-radius: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            box-shadow: 0 20px 50px rgba(74, 140, 127, 0.3);
+        }
+
+        .phone-mockup img {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .phone-mockup h3 {
+            color: #fff;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .phone-mockup p {
+            color: rgba(255,255,255,0.8);
+            font-size: 14px;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 30px;
+            background: #f9fafb;
+        }
+
+        .testimonials-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .testimonial-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .testimonial-card p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.7;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            font-size: 15px;
+            font-weight: 600;
+            color: #4A8C7F;
+        }
+
+        .testimonial-role {
+            font-size: 13px;
+            color: #999;
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 100px 30px;
+            background: linear-gradient(135deg, #4A8C7F 0%, #3a7269 100%);
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 38px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            font-size: 18px;
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 35px;
+        }
+
+        .cta .btn-primary {
+            background: #fff;
+            color: #4A8C7F;
+        }
+
+        .cta .btn-primary:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px 30px;
+            background: #1a1a1a;
+            color: #999;
+        }
+
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo img {
+            width: 35px;
+            height: 35px;
+            border-radius: 8px;
+        }
+
+        .footer-logo span {
+            font-size: 18px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .footer-links a {
+            color: #999;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #4A8C7F;
+        }
+
+        .footer-copy {
+            font-size: 14px;
+        }
+
+        .feature-card,
+        .step,
+        .tailor-benefits li {
+            cursor: pointer;
+        }
+
+        .step {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .step:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .tailor-benefits li {
+            transition: background 0.2s, padding-left 0.2s;
+            padding-left: 4px;
+            border-radius: 8px;
+        }
+
+        .tailor-benefits li:hover {
+            background: #f4faf8;
+            padding-left: 8px;
+        }
+
+        /* Feature Modal */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(20, 30, 35, 0.55);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 200;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+        }
+
+        .modal-overlay.is-open {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal {
+            background: #fff;
+            border-radius: 24px;
+            max-width: 520px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: 35px;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+            transform: translateY(20px);
+            transition: transform 0.25s ease;
+            position: relative;
+        }
+
+        .modal-overlay.is-open .modal {
+            transform: translateY(0);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 18px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: none;
+            background: #f1f3f4;
+            color: #555;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+            line-height: 1;
+        }
+
+        .modal-close:hover {
+            background: #e0e3e5;
+        }
+
+        .modal-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 20px;
+            background: #E8F2EF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            font-size: 32px;
+        }
+
+        .modal-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .modal-tagline {
+            font-size: 15px;
+            color: #777;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .modal-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px;
+        }
+
+        .modal-list li {
+            padding: 10px 0 10px 30px;
+            position: relative;
+            font-size: 15px;
+            color: #444;
+            line-height: 1.5;
+            border-bottom: 1px solid #f0f2f4;
+        }
+
+        .modal-list li:last-child {
+            border-bottom: none;
+        }
+
+        .modal-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 10px;
+            width: 20px;
+            height: 20px;
+            background: #E8F2EF;
+            color: #4A8C7F;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .modal-cta {
+            display: inline-block;
+            background: #4A8C7F;
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .modal-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(74, 140, 127, 0.3);
+        }
+
+        /* Hyderabad Badge */
+        .city-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #E8F2EF;
+            color: #4A8C7F;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 12px;
+        }
+
+        .city-badge::before {
+            content: "📍";
+            font-size: 14px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(74, 140, 127, 0.12);
+            color: #4A8C7F;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* Areas Section */
+        .areas {
+            padding: 100px 30px;
+            background: #fff;
+        }
+
+        .areas-grid {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .area-pill {
+            background: #f9fafb;
+            border: 2px solid #E8F2EF;
+            border-radius: 12px;
+            padding: 18px 15px;
+            text-align: center;
+            font-size: 15px;
+            font-weight: 600;
+            color: #555;
+            transition: transform 0.3s, border-color 0.3s, background 0.3s, color 0.3s;
+        }
+
+        .area-pill:hover {
+            transform: translateY(-3px);
+            border-color: #4A8C7F;
+            background: #E8F2EF;
+            color: #4A8C7F;
+        }
+
+        .areas-note {
+            max-width: 1000px;
+            margin: 30px auto 0;
+            text-align: center;
+            font-size: 15px;
+            color: #888;
+            font-style: italic;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tailors-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .areas-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .city-badge {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .step {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <a href="#" class="nav-logo">
+                <img src="assets/icon.png" alt="Tailor Connect">
+                <span>Tailor Connect</span>
+                <span class="city-badge">Hyderabad</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#areas">Areas</a></li>
+                <li><a href="#for-tailors">For Tailors</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="assets/icon.png" alt="Tailor Connect Logo">
+            <h1>Find the Perfect <span>Tailor</span> in Hyderabad</h1>
+            <p>Connect with skilled tailors across Banjara Hills, Jubilee Hills, Madhapur, Gachibowli and more. Place orders, track progress, and chat directly — all from one app.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Download the App</a>
+                <a href="#how-it-works" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-title">
+            <h2>Everything You Need</h2>
+            <p>Whether you're a customer or a tailor, we've got you covered</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-feature="find">
+                <div class="feature-icon">🔍</div>
+                <h3>Find Tailors in Hyderabad</h3>
+                <p>Browse and discover skilled tailors across Hyderabad. View their profiles, ratings, and specialties before you choose.</p>
+            </div>
+            <div class="feature-card" data-feature="order">
+                <div class="feature-icon">📋</div>
+                <h3>Easy Ordering</h3>
+                <p>Place orders with your measurements and requirements. Choose from a variety of services and get instant quotes.</p>
+            </div>
+            <div class="feature-card" data-feature="track">
+                <div class="feature-icon">📍</div>
+                <h3>Real-Time Tracking</h3>
+                <p>Track your order status from start to finish. Know exactly when your clothes will be ready for pickup.</p>
+            </div>
+            <div class="feature-card" data-feature="chat">
+                <div class="feature-icon">💬</div>
+                <h3>Direct Chat</h3>
+                <p>Message your tailor directly within the app. Discuss details, send photos, and get updates instantly.</p>
+            </div>
+            <div class="feature-card" data-feature="reviews">
+                <div class="feature-icon">⭐</div>
+                <h3>Reviews & Ratings</h3>
+                <p>Read genuine reviews from other customers. Leave your own feedback to help the community find great tailors.</p>
+            </div>
+            <div class="feature-card" data-feature="nologin">
+                <div class="feature-icon">🔒</div>
+                <h3>No Login Required</h3>
+                <p>Browse tailors freely without creating an account. Only sign up when you're ready to place your first order.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas We Serve -->
+    <section class="areas" id="areas">
+        <div class="section-title">
+            <h2>Areas We Serve in Hyderabad</h2>
+            <p>Trusted tailors available across the city</p>
+        </div>
+        <div class="areas-grid">
+            <div class="area-pill">Banjara Hills</div>
+            <div class="area-pill">Jubilee Hills</div>
+            <div class="area-pill">Madhapur</div>
+            <div class="area-pill">Kondapur</div>
+            <div class="area-pill">Gachibowli</div>
+            <div class="area-pill">Hitech City</div>
+            <div class="area-pill">Kukatpally</div>
+            <div class="area-pill">Ameerpet</div>
+            <div class="area-pill">Begumpet</div>
+            <div class="area-pill">Secunderabad</div>
+            <div class="area-pill">Mehdipatnam</div>
+            <div class="area-pill">Tolichowki</div>
+            <div class="area-pill">Manikonda</div>
+            <div class="area-pill">Miyapur</div>
+            <div class="area-pill">Nallagandla</div>
+            <div class="area-pill">Financial District</div>
+        </div>
+        <p class="areas-note">Tailors available across Hyderabad and Secunderabad.</p>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-title">
+            <h2>How It Works</h2>
+            <p>Get your clothes tailored in 4 simple steps</p>
+        </div>
+        <div class="steps">
+            <div class="step" data-step="search">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Search for Tailors in Hyderabad</h3>
+                    <p>Open the app and browse tailors across Hyderabad. Filter by locality, service type, rating, or distance.</p>
+                </div>
+            </div>
+            <div class="step" data-step="choose">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Choose Your Tailor</h3>
+                    <p>View detailed profiles with photos, reviews, pricing, and specialties. Pick the perfect match for your needs.</p>
+                </div>
+            </div>
+            <div class="step" data-step="place">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Place Your Order</h3>
+                    <p>Submit your measurements, select services, and add any special instructions. Your tailor gets notified instantly.</p>
+                </div>
+            </div>
+            <div class="step" data-step="collect">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Track & Collect</h3>
+                    <p>Follow your order in real-time. Chat with your tailor for updates and collect your perfectly tailored clothes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Tailors Section -->
+    <section class="for-tailors" id="for-tailors">
+        <div class="tailors-content">
+            <div class="tailors-text">
+                <h2>Are You a Tailor in Hyderabad?</h2>
+                <p>Grow your business with Tailor Connect. Reach new customers across Hyderabad, manage orders efficiently, and build your reputation online.</p>
+                <ul class="tailor-benefits">
+                    <li data-benefit="discovered">Get discovered by customers across Hyderabad</li>
+                    <li data-benefit="dashboard">Manage all your orders from one dashboard</li>
+                    <li data-benefit="customer-chat">Chat directly with customers about their needs</li>
+                    <li data-benefit="profile">Build your profile with photos and reviews</li>
+                    <li data-benefit="accept">Accept or decline orders with one tap</li>
+                    <li data-benefit="free">Free to join — no monthly fees</li>
+                </ul>
+                <a href="#" class="btn-primary">Join as a Tailor</a>
+            </div>
+            <div class="tailors-image">
+                <div class="phone-mockup">
+                    <img src="assets/icon.png" alt="Tailor Connect App">
+                    <h3>Tailor Connect</h3>
+                    <p>Hyderabad's Tailoring App</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>What People Say</h2>
+            <p>Loved by customers and tailors alike</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"I found an amazing tailor right in Banjara Hills that I never knew existed. The app made the whole process so easy!"</p>
+                <div class="testimonial-author">Priya S.</div>
+                <div class="testimonial-role">Customer · Banjara Hills</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"Since joining Tailor Connect, my customer base across Hyderabad has grown significantly. The order management system saves me so much time."</p>
+                <div class="testimonial-author">Mohammed R.</div>
+                <div class="testimonial-role">Tailor · Tolichowki</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"Being able to chat with my tailor in Madhapur directly and track my order gives me so much peace of mind. Highly recommend!"</p>
+                <div class="testimonial-author">Anita K.</div>
+                <div class="testimonial-role">Customer · Madhapur</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"The dashboard is brilliant. I can see all my Hyderabad orders, respond to customers, and manage my profile — all in one place."</p>
+                <div class="testimonial-author">Rajesh T.</div>
+                <div class="testimonial-role">Tailor · Kukatpally</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <h2>Ready to Find Your Tailor in Hyderabad?</h2>
+        <p>Download Tailor Connect today and experience tailoring made simple — right here in Hyderabad.</p>
+        <a href="#" class="btn-primary">Download Now</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="assets/icon.png" alt="Tailor Connect">
+                <span>Tailor Connect</span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#areas">Areas</a></li>
+                <li><a href="#for-tailors">For Tailors</a></li>
+                <li><a href="mailto:sharath@mooreslab.ai">Contact</a></li>
+            </ul>
+            <div class="footer-copy">
+                &copy; 2026 Tailor Connect · Hyderabad, India · All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Feature Modal -->
+    <div class="modal-overlay" id="featureModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal">
+            <button class="modal-close" aria-label="Close" id="modalClose">×</button>
+            <div class="modal-icon" id="modalIcon"></div>
+            <h2 class="modal-title" id="modalTitle"></h2>
+            <p class="modal-tagline" id="modalTagline"></p>
+            <ul class="modal-list" id="modalList"></ul>
+            <a href="#contact" class="modal-cta" id="modalCta">Download the App</a>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const FEATURES = {
+                find: {
+                    icon: "🔍",
+                    title: "Find Tailors in Hyderabad",
+                    tagline: "Discover verified tailors across every locality in Hyderabad — from Banjara Hills to Kukatpally.",
+                    points: [
+                        "Browse tailors filtered by your area",
+                        "See photos, ratings, and real customer reviews",
+                        "Compare prices and delivery times side-by-side",
+                        "Filter by specialty — suits, blouses, kurtas, alterations",
+                    ],
+                },
+                order: {
+                    icon: "📋",
+                    title: "Easy Ordering",
+                    tagline: "Place your order in under a minute — measurements, photos, and instructions all in one place.",
+                    points: [
+                        "Submit your measurements directly in the app",
+                        "Add reference photos and special instructions",
+                        "Get an instant price quote before you confirm",
+                        "Choose from dozens of services and fabrics",
+                    ],
+                },
+                track: {
+                    icon: "📍",
+                    title: "Real-Time Tracking",
+                    tagline: "Always know where your order stands — no more calling to ask if it's ready.",
+                    points: [
+                        "Live status: Pending → Accepted → In Progress → Completed",
+                        "Estimated completion date on every order",
+                        "Get notified the moment your clothes are ready",
+                        "Full order history saved for future reference",
+                    ],
+                },
+                chat: {
+                    icon: "💬",
+                    title: "Direct Chat",
+                    tagline: "Message your tailor directly — no phone tag, no missed calls.",
+                    points: [
+                        "In-app messaging tied to each order",
+                        "Send fabric samples or design reference photos",
+                        "Quick replies for common questions",
+                        "Full chat history saved per conversation",
+                    ],
+                },
+                reviews: {
+                    icon: "⭐",
+                    title: "Reviews & Ratings",
+                    tagline: "Pick tailors you can trust — backed by real reviews from real customers in Hyderabad.",
+                    points: [
+                        "Verified 5-star ratings on every tailor profile",
+                        "Read detailed reviews before you book",
+                        "Leave your own feedback after each order",
+                        "Help your neighborhood find great tailors",
+                    ],
+                },
+                nologin: {
+                    icon: "🔒",
+                    title: "No Login Required",
+                    tagline: "Browse first, sign up later — no pressure to create an account just to look around.",
+                    points: [
+                        "Explore tailor profiles without an account",
+                        "Compare prices and ratings freely",
+                        "Sign up only when you're ready to order",
+                        "Quick signup with email — no spam, ever",
+                    ],
+                },
+            };
+
+            const STEPS = {
+                search: {
+                    icon: "1",
+                    title: "Search for Tailors in Hyderabad",
+                    tagline: "Open the app and the entire Hyderabad tailor directory is at your fingertips — no signup needed.",
+                    points: [
+                        "Pick from 24+ Hyderabad localities",
+                        "Filter by service: stitching, alteration, embroidery",
+                        "Sort by rating, price, or fastest delivery",
+                        "Browse without creating an account",
+                    ],
+                },
+                choose: {
+                    icon: "2",
+                    title: "Choose Your Tailor",
+                    tagline: "Make an informed pick — every tailor has a full profile with proof of work.",
+                    points: [
+                        "See pricing for each service before you book",
+                        "Read genuine customer reviews",
+                        "View work samples and photos",
+                        "Check delivery time estimates",
+                    ],
+                },
+                place: {
+                    icon: "3",
+                    title: "Place Your Order",
+                    tagline: "Submit your order in under a minute — your tailor is notified instantly.",
+                    points: [
+                        "Enter measurements directly in the app",
+                        "Add reference photos and special instructions",
+                        "Confirm pricing upfront — no surprises",
+                        "Sign up only at this step if you haven't already",
+                    ],
+                },
+                collect: {
+                    icon: "4",
+                    title: "Track & Collect",
+                    tagline: "Follow your order from accepted to ready-for-pickup in real time.",
+                    points: [
+                        "Live status updates on every order",
+                        "Chat with your tailor anytime for changes",
+                        "Get notified the moment your clothes are ready",
+                        "Leave a review after pickup to help others",
+                    ],
+                },
+            };
+
+            const BENEFITS = {
+                discovered: {
+                    icon: "📣",
+                    title: "Get Discovered Across Hyderabad",
+                    tagline: "Customers in your area find you — no marketing budget needed.",
+                    points: [
+                        "Show up when customers search your locality",
+                        "Higher ratings rank you higher in results",
+                        "Stand out with photos and detailed services",
+                        "Reach customers who'd never find your shop otherwise",
+                    ],
+                },
+                dashboard: {
+                    icon: "📊",
+                    title: "One Dashboard for All Orders",
+                    tagline: "Your daily workflow in one screen — no more notebooks or scattered messages.",
+                    points: [
+                        "All pending, active, and completed orders in one view",
+                        "Filter by status to focus on what's urgent",
+                        "Track earnings and order count over time",
+                        "Quick access to customer details on every order",
+                    ],
+                },
+                "customer-chat": {
+                    icon: "💬",
+                    title: "Chat Directly With Customers",
+                    tagline: "Clarify details before you start — no missed phone calls, no confusion.",
+                    points: [
+                        "In-app chat tied to each order",
+                        "Receive photos of fabric and reference designs",
+                        "Quick replies for common questions",
+                        "Full chat history saved per customer",
+                    ],
+                },
+                profile: {
+                    icon: "🏆",
+                    title: "Build Your Reputation Online",
+                    tagline: "Your work speaks for itself — let customers see it.",
+                    points: [
+                        "Showcase your best work with photos",
+                        "Verified reviews build customer trust",
+                        "List your specialties and pricing transparently",
+                        "Update your profile anytime",
+                    ],
+                },
+                accept: {
+                    icon: "👌",
+                    title: "Accept or Decline With One Tap",
+                    tagline: "Full control over your workload — never feel obligated to take an order.",
+                    points: [
+                        "Review order details before committing",
+                        "Decline orders that don't fit your schedule",
+                        "Set your own delivery timeline",
+                        "Customers are notified automatically",
+                    ],
+                },
+                free: {
+                    icon: "🎁",
+                    title: "Free to Join — Always",
+                    tagline: "No monthly fees, no commission tricks. You keep what you earn.",
+                    points: [
+                        "Zero signup cost",
+                        "No monthly subscription",
+                        "Keep 100% of your customer payments",
+                        "Cancel your profile anytime",
+                    ],
+                },
+            };
+
+            const overlay = document.getElementById("featureModal");
+            const iconEl = document.getElementById("modalIcon");
+            const titleEl = document.getElementById("modalTitle");
+            const taglineEl = document.getElementById("modalTagline");
+            const listEl = document.getElementById("modalList");
+            const closeBtn = document.getElementById("modalClose");
+
+            function openModal(data) {
+                if (!data) return;
+                iconEl.textContent = data.icon;
+                titleEl.textContent = data.title;
+                taglineEl.textContent = data.tagline;
+                listEl.innerHTML = data.points
+                    .map((p) => "<li>" + p + "</li>")
+                    .join("");
+                overlay.classList.add("is-open");
+                document.body.style.overflow = "hidden";
+            }
+
+            function closeModal() {
+                overlay.classList.remove("is-open");
+                document.body.style.overflow = "";
+            }
+
+            document.querySelectorAll(".feature-card[data-feature]").forEach((card) => {
+                card.addEventListener("click", () => openModal(FEATURES[card.dataset.feature]));
+            });
+
+            document.querySelectorAll(".step[data-step]").forEach((step) => {
+                step.addEventListener("click", () => openModal(STEPS[step.dataset.step]));
+            });
+
+            document.querySelectorAll(".tailor-benefits li[data-benefit]").forEach((item) => {
+                item.addEventListener("click", () => openModal(BENEFITS[item.dataset.benefit]));
+            });
+
+            closeBtn.addEventListener("click", closeModal);
+            overlay.addEventListener("click", (e) => {
+                if (e.target === overlay) closeModal();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") closeModal();
+            });
+        })();
+    </script>
+
+</body>
+</html>
